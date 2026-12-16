@@ -31,7 +31,9 @@
 		 */
 		public function find(Query $query)
 		{
-			return $this->createEntities($this->applyQuery($query)->fetchAll());
+			/** @var \Dibi\Row[] $rows */
+			$rows = $this->applyQuery($query)->fetchAll();
+			return $this->createEntities($rows);
 		}
 
 
@@ -42,6 +44,7 @@
 		 */
 		public function findOne(Query $query)
 		{
+			/** @var (\Dibi\Row&iterable<string, mixed>)|NULL $row */
 			$row = $this->applyQuery($query)
 				->removeClause('limit')
 				->removeClause('offset')
