@@ -42,6 +42,7 @@
 		 */
 		protected function getByColumn($column, $value)
 		{
+			/** @var (\Dibi\Row&iterable<string, mixed>)|NULL $row */
 			$row = $this->connection->select('*')
 				->from($this->getTable())
 				->where('%n = ?', $column, $value)
