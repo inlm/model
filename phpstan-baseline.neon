@@ -85,7 +85,7 @@ parameters:
 			path: tests/InlmModel/TQueryableEntity.phpt
 
 		-
-			message: '#^Parameter \#1 \$dibiRow of method LeanMapper\\Repository\:\:createEntity\(\) expects Dibi\\Row&iterable\<string, mixed\>, array\|Dibi\\Row given\.$#'
+			message: '#^Parameter \#1 \$dibiRow of method LeanMapper\\Repository\:\:createEntity\(\) expects Dibi\\Row&iterable\<string, mixed\>, array\<mixed\>\|Dibi\\Row given\.$#'
 			identifier: argument.type
 			count: 1
 			path: tests/InlmModel/TQueryableEntity.phpt
@@ -109,13 +109,7 @@ parameters:
 			path: tests/InlmModel/TQueryableRepository.phpt
 
 		-
-			message: '#^Parameter \#1 \$dibiRow of method LeanMapper\\Repository\:\:createEntity\(\) expects Dibi\\Row&iterable\<string, mixed\>, array\|Dibi\\Row given\.$#'
-			identifier: argument.type
-			count: 1
-			path: tests/InlmModel/TQueryableRepository.phpt
-
-		-
-			message: '#^Parameter \#1 \$rows of method LeanMapper\\Repository\:\:createEntities\(\) expects array\<Dibi\\Row\>, array given\.$#'
+			message: '#^Parameter \#1 \$dibiRow of method LeanMapper\\Repository\:\:createEntity\(\) expects Dibi\\Row&iterable\<string, mixed\>, array\<mixed\>\|Dibi\\Row given\.$#'
 			identifier: argument.type
 			count: 1
 			path: tests/InlmModel/TQueryableRepository.phpt
@@ -133,7 +127,7 @@ parameters:
 			path: tests/InlmModel/TRepository.phpt
 
 		-
-			message: '#^Parameter \#1 \$dibiRow of method LeanMapper\\Repository\:\:createEntity\(\) expects Dibi\\Row&iterable\<string, mixed\>, array\|Dibi\\Row given\.$#'
+			message: '#^Parameter \#1 \$dibiRow of method LeanMapper\\Repository\:\:createEntity\(\) expects Dibi\\Row&iterable\<string, mixed\>, array\<mixed\>\|Dibi\\Row given\.$#'
 			identifier: argument.type
 			count: 1
 			path: tests/InlmModel/TRepository.phpt
