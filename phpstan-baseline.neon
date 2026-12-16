@@ -85,12 +85,6 @@ parameters:
 			path: tests/InlmModel/TQueryableEntity.phpt
 
 		-
-			message: '#^Parameter \#1 \$dibiRow of method LeanMapper\\Repository\:\:createEntity\(\) expects Dibi\\Row&iterable\<string, mixed\>, array\|Dibi\\Row given\.$#'
-			identifier: argument.type
-			count: 1
-			path: tests/InlmModel/TQueryableEntity.phpt
-
-		-
 			message: '#^Method Inlm\\Model\\Tests\\TQueryableRepository\\BookRepository\:\:find\(\) should return iterable\<Inlm\\Model\\Tests\\TQueryableRepository\\Book\> but returns iterable\<LeanMapper\\Entity\>\.$#'
 			identifier: return.type
 			count: 1
@@ -109,18 +103,6 @@ parameters:
 			path: tests/InlmModel/TQueryableRepository.phpt
 
 		-
-			message: '#^Parameter \#1 \$dibiRow of method LeanMapper\\Repository\:\:createEntity\(\) expects Dibi\\Row&iterable\<string, mixed\>, array\|Dibi\\Row given\.$#'
-			identifier: argument.type
-			count: 1
-			path: tests/InlmModel/TQueryableRepository.phpt
-
-		-
-			message: '#^Parameter \#1 \$rows of method LeanMapper\\Repository\:\:createEntities\(\) expects array\<Dibi\\Row\>, array given\.$#'
-			identifier: argument.type
-			count: 1
-			path: tests/InlmModel/TQueryableRepository.phpt
-
-		-
 			message: '#^Method Inlm\\Model\\Tests\\TRepository\\BookRepository\:\:createNewEntity\(\) should return Inlm\\Model\\Tests\\TRepository\\Book but returns LeanMapper\\Entity\.$#'
 			identifier: return.type
 			count: 1
@@ -129,11 +111,5 @@ parameters:
 		-
 			message: '#^Method Inlm\\Model\\Tests\\TRepository\\BookRepository\:\:getByColumn\(\) should return Inlm\\Model\\Tests\\TRepository\\Book\|null but returns LeanMapper\\Entity\|null\.$#'
 			identifier: return.type
-			count: 1
-			path: tests/InlmModel/TRepository.phpt
-
-		-
-			message: '#^Parameter \#1 \$dibiRow of method LeanMapper\\Repository\:\:createEntity\(\) expects Dibi\\Row&iterable\<string, mixed\>, array\|Dibi\\Row given\.$#'
-			identifier: argument.type
 			count: 1
 			path: tests/InlmModel/TRepository.phpt
